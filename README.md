@@ -1,0 +1,5 @@
+The DriverPass project is a web platform that student drivers can use to pick training packages, register, study/learn course materials online, take practice exams, schedule road lessons, track progress, and see their status. The system also gives staff and admins role-based tools to manage accounts, vehicles, instructors, and reports.
+
+What I did well in this project is how I broke down the requirements given by the stakeholder group, and I illustrated the mapping of the core workflows into clear use cases and access rules. I was also able to remove technical jargon in my presentation to relay key information from my diagrams to the stakeholders so they would know what would need to be done and what the main actors and roles are for the system to work properly.
+
+The part of my work I would choose to revise would be the requirements foundation, specifically the functional and non-functional requirements so they can stay more concrete as the design evolves. I would improve them by re-verifying drafts with real instructor and student feedback and rewriting vague items into measurable, testable specifications so they can stay closely aligned with my UML diagrams.
